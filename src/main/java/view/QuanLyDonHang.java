@@ -284,7 +284,7 @@ if (hoTen.isEmpty() || ngayNhan.isEmpty() || ngayTra.isEmpty()) {
 
 // Kiểm tra định dạng ngày dd/MM/yyyy
 SimpleDateFormat sdf = new SimpleDateFormat("dd/MM/yyyy");
-sdf.setLenient(false);
+sdf.setLenient(true);
 
 Date parsedNgayNhan = null;
 Date parsedNgayTra = null;
